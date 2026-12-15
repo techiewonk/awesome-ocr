@@ -586,6 +586,7 @@ Contributions are welcome, as is feedback.
 - [docparser](https://docparser.com/
 - [ocrolus](https://www.ocrolus.com/)
 - [Butler Labs](https://www.butlerlabs.ai/)
+- [Blue Wolf Labs](https://bluewolflabs.ai) - OCR API (Tsuki) and open-weights model (Hoshi) for PDFs, scans and phone photos; PureDocBench 81.19 / 79.93 (author-reported)
 
 ## 15. <a name='Fileformatsandtools'></a>File formats and tools
 
